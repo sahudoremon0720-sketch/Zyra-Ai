@@ -1,6 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Zyra AI</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#7a5cfa">
 <meta name="claude:search" content="Zyra AI chat app home screen prototype. Try locked and unlocked modes, plans in rupees, image and video models, sizes and daily credits.">
 <style>
 :root{--bg:#f8f8fb;--card:#fff;--ink:#0d0d12;--mute:#62667a;--line:#dcdde8;--g:linear-gradient(90deg,#08cdfd,#a81cfa);color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
@@ -126,4 +129,5 @@ btn('Go to Home page',()=>{s.style.display='none';try{localStorage.setItem('zyra
 let seen=false;try{seen=!!localStorage.getItem('zyraIn6')}catch(e){}
 if(!seen)intro(0);
 show();
-</script></body></html>
+</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
+</body></html>
